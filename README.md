@@ -6,10 +6,10 @@ This project is an Inventory Management Dashboard for Wide World Importers. It i
 
 The application uses ASP.NET Core Web API and SQL Server to retrieve inventory information.
 
-## Development Team
+## The Development Team
 
-- Harsh Viradiya
-- Deep Patel
+- Harsh Viradiya – Developer
+- Deep Patel – Operations Specialist
 
 **Team Name:** Digital Duo
 
