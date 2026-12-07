@@ -1,25 +1,84 @@
-# WWI.WebAPI
+# Inventory Management Dashboard – Wide World Importers
 
-### Project Description
-This project serves as a *starting point* for the COMP268 - Enterprise Application Development 2 final project. It is created by the faculty of Business Information Systems at Saskatchewan Polytechnic.
+## About WWI-API
 
-### Data Context
-WWI.WebAPI uses the sample database of Wide World Importers (WWI) created by Microsoft.
+This project is an Inventory Management Dashboard for Wide World Importers. It is developed as part of COMP268 – Enterprise Application Development 2 at Saskatchewan Polytechnic.
 
-In COMP267 and COMP268 WWI is used to learn about RESTful APIs, enterprise patterns, DevOps, and agile methodologies.
+The application uses ASP.NET Core Web API and SQL Server to retrieve inventory information.
 
-### Database Connection
-In **appsettings.json**, there is a connection string to a *localhost database*.  If your local environment does not use localhost, be sure to update your connection string!
+## Development Team
 
-**If you do not have a local copy of WWI DB**, you can download a .bak from the link below and restore the database on your localhost. 
-[https://github.com/Microsoft/sql-server-samples/releases/tag/wide-world-importers-v1.0](url)
+- Harsh Viradiya
+- Deep Patel
 
-### API Endpoint Testing
-The API is configured with Swagger UI. To navigate to the Swagger page, run the project locally, and append **/swagger** to your https URL. 
+**Team Name:** Digital Duo
 
-The starter project comes with a ***/dbtest*** endpoint to confirm the database connection works. This test is written directly in Program.cs for simplicity. 
+## Project Vision
 
-### How To Run This Project
-Clone the repository and open the project in Visual Studio (VS).
+The main goal of this project is to help warehouse managers check available products, view stock quantities, and identify products that are running low.
 
-Run the project using VS and navigate to the /swagger URL. There is a single /dbtest endpoint you can attempt. If the database can successfully connect, a "Connected" message appears as a response. 
+The dashboard will make inventory information easier to access and help warehouse managers make better stock-related decisions.
+
+## Current Features
+
+### View Current Stock Levels
+
+The Stock Items API currently supports:
+
+- Displaying stock item IDs.
+- Displaying stock item names.
+- Showing quantities available on hand.
+- Searching stock items by ID.
+- Searching stock items by product name.
+
+### API Endpoints
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | `/api/StockItems` | Get all stock items |
+| GET | `/api/StockItems/search/{searchTerm}` | Search by ID or product name |
+| GET | `/dbtest` | Check database connection |
+
+## Database
+
+The project uses the Wide World Importers sample database from Microsoft SQL Server.
+
+The stock information comes from:
+
+- `Warehouse.StockItems`
+- `Warehouse.StockItemHoldings`
+
+The application retrieves the product name and quantity on hand using the stock item ID.
+
+## Technologies Used
+
+- C#
+- ASP.NET Core Web API
+- .NET 9
+- SQL Server
+- Entity Framework Core
+- Swagger
+- GitHub
+- GitHub Actions
+
+## Branching Convention
+
+- `main` – Main project branch.
+- `feature/<feature-name>` – Used for developing new features.
+- Pull requests are used to review changes before merging into the main branch.
+
+## How to Run the Project
+
+1. Clone the GitHub repository.
+2. Open `WWI.WebAPI.sln` in Visual Studio 2022.
+3. Make sure SQL Server and the Wide World Importers database are installed.
+4. Update the database connection string in `appsettings.json` for your local SQL Server.
+5. Restore NuGet packages.
+6. Build and run the project.
+7. Open `/swagger` in your browser to test the API endpoints.
+
+## Project Status
+
+The View Current Stock Levels API has been implemented and tested successfully.
+
+Additional inventory features can be developed in future iterations.
