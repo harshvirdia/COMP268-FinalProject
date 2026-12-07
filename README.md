@@ -85,6 +85,7 @@ The Stock Items API was tested successfully using Swagger.
 - GET /api/StockItems/search/106 – Successfully searches by StockItemID.
 - GET /api/StockItems/search/Alien officer hoodie – Successfully searches by product name.
 - GET /dbtest – Database connection confirmed.
+- Manual GitHub Actions workflow trigger tested successfully on the main branch.
 
 GitHub Actions completed successfully, including the build and formatting checks.
 
