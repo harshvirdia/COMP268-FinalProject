@@ -14,7 +14,9 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-builder.Services.AddDbContext<WideWorldContext>(options => options.UseSqlServer("WWIConString"));
+builder.Services.AddDbContext<WideWorldContext>(options =>
+    options.UseSqlServer(
+        builder.Configuration.GetConnectionString("WWIConString")));
 
 //register dependency injection
 builder.Services.AddScoped<ICustomerRepository, CustomerRepository>();
