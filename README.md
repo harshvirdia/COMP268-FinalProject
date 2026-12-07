@@ -13,6 +13,7 @@ The application uses ASP.NET Core Web API and SQL Server to retrieve inventory i
 
 **Team Name:** Digital Duo
 
+
 ## Project Vision
 
 The main goal of this project is to help warehouse managers check available products, view stock quantities, and identify products that are running low.
