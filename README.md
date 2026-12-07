@@ -77,6 +77,17 @@ The application retrieves the product name and quantity on hand using the stock 
 6. Build and run the project.
 7. Open `/swagger` in your browser to test the API endpoints.
 
+## Testing Results
+
+The Stock Items API was tested successfully using Swagger.
+
+- GET /api/StockItems – Successfully retrieves stock items.
+- GET /api/StockItems/search/106 – Successfully searches by StockItemID.
+- GET /api/StockItems/search/Alien officer hoodie – Successfully searches by product name.
+- GET /dbtest – Database connection confirmed.
+
+GitHub Actions completed successfully, including the build and formatting checks.
+
 ## Project Status
 
 The View Current Stock Levels API has been implemented and tested successfully.
